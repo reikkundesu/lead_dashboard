@@ -18,7 +18,7 @@ npm run setup:env
 DATABASE_URL="postgresql://postgres:YOUR_PASSWORD@localhost:5432/lead_dashboard?schema=public"
 ```
 
-## Option 2: psql
+## Using psql command
 Run in command prompt/powershell:
 ```powershell
 psql -U postgres -c "CREATE DATABASE lead_dashboard;"
@@ -29,10 +29,28 @@ Run in command prompt/powershell:
 npm run db:migrate
 npm run seed
 ```
-#Run the development server. 
+## Run the development server. 
 1. Run in command prompt/powershell:
 ```powershell
 npm run dev
 ```
-2. Access webpage in browser URL: localhost:3000
+2. Access webpage in browser URL: `localhost:3000`
 
+
+# Common Connection Problems
+
+### Password authentication failed
+
+Edit `backend/.env` and make sure the password in `DATABASE_URL` matches your PostgreSQL password.
+
+### Port 5432 already in use
+
+PostgreSQL may already be running, which is usually okay. If another app is using port 5432, change your PostgreSQL port and update the `DATABASE_URL`.
+
+### Database does not exist
+
+Create it first:
+
+```powershell
+psql -U postgres -c "CREATE DATABASE lead_dashboard;"
+```
