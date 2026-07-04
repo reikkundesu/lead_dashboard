@@ -1,3 +1,12 @@
+# The Stack
+* Frontend: React + TypeScript + Tailwind CSS
+* Backend: Node.js + Express + TypeScript
+* Database: PostgreSQL
+* ORM: Prisma
+* Validation: Zod
+* Testing: Vitest + Supertest
+* Package Manager: npm
+
 # Lead Dashboard Setup Instructions
 
 This project uses PostgreSQL locally and does not require Docker. Created in windows environment. 
