@@ -7,6 +7,8 @@
 * Testing: Vitest + Supertest
 * Package Manager: npm
 
+I also used AI as an assistant for the development. 
+
 # Lead Dashboard Setup Instructions
 
 This project uses PostgreSQL locally and does not require Docker. Created in windows environment. 
