@@ -1,19 +1,21 @@
 {
-  "name": "lead_dashboard",
+  "name": "lead-dashboard-react-clean",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "seed": "npm run seed --prefix backend",
-    "db:migrate": "npm run db:migrate --prefix backend",
-    "db:studio": "npm run db:studio --prefix backend",
-    "setup:env": "node scripts/setup-env.js"
+    "setup:env": "node scripts/setup-env.cjs",
+    "dev": "concurrently -n API,WEB -c blue,magenta \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "db:generate": "npm run db:generate -w backend",
+    "db:migrate": "npm run db:migrate -w backend",
+    "seed": "npm run seed -w backend",
+    "reset:db": "npm run reset:db -w backend"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
-    "concurrently": "^10.0.3"
+    "concurrently": "^8.2.2"
   }
 }
