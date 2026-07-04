@@ -19,18 +19,18 @@ DATABASE_URL="postgresql://postgres:YOUR_PASSWORD@localhost:5432/lead_dashboard?
 ```
 
 ## Using psql command
-Run in command in project root:
+Run command in project root:
 ```powershell
 psql -U postgres -c "CREATE DATABASE lead_dashboard;"
 ```
 ## Migrate database and seed data. 
-Run in command project root:
+Run command in project root:
 ```powershell
 npm run db:migrate
 npm run seed
 ```
 ## Run the development server. 
-1. Run in command project root:
+1. Run command project root:
 ```powershell
 npm run dev
 ```
