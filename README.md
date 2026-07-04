@@ -8,7 +8,8 @@ npm install
 npm run setup:env
 ```
 
-## Using pgAdmin
+## Create the database.
+### Option #1: Using pgAdmin
 1. Install PostgreSQL from the official installer for windows
 2. Save your 'postgres' user password.
 3. Open pgAdmin.
@@ -17,12 +18,12 @@ npm run setup:env
 ```env
 DATABASE_URL="postgresql://postgres:YOUR_PASSWORD@localhost:5432/lead_dashboard?schema=public"
 ```
-
-## Using psql command
+### Option #2: Using psql command
 Run command in project root:
 ```powershell
 psql -U postgres -c "CREATE DATABASE lead_dashboard;"
 ```
+
 ## Migrate database and seed data. 
 Run command in project root:
 ```powershell
